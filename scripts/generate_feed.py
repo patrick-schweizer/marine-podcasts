@@ -11,6 +11,8 @@ podcast_category sitemap).
 import email.utils
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from html import unescape
@@ -62,10 +64,28 @@ TIMEOUT = 30
 MAX_PAGES_CAP = 50
 
 
+RETRIES = 3          # for 429/5xx responses
+POLITE_DELAY = 0.5   # seconds between episode page fetches
+
+
 def fetch(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-        return resp.read().decode("utf-8", errors="replace")
+    """Fetch a URL, retrying with exponential backoff on 429/5xx."""
+    last_error: Exception | None = None
+    for attempt in range(RETRIES + 1):
+        if attempt:
+            delay = 5 * 2 ** (attempt - 1)
+            print(f"  retrying in {delay}s after error: {url}", file=sys.stderr)
+            time.sleep(delay)
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+                return resp.read().decode("utf-8", errors="replace")
+        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as exc:
+            retryable = not isinstance(exc, urllib.error.HTTPError) or exc.code == 429 or exc.code >= 500
+            if not retryable:
+                raise
+            last_error = exc
+    raise last_error
 
 
 def head_size(url: str) -> int:
@@ -326,6 +346,7 @@ def collect_section(section_url: str, cache: dict) -> tuple[list[dict], str]:
 
     episodes = []
     for i, url in enumerate(episode_urls, 1):
+        time.sleep(POLITE_DELAY)
         ep = get_episode(url, cache)
         if ep:
             episodes.append(ep)
