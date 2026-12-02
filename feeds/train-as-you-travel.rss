@@ -9,43 +9,7 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education"/>
     <atom:link href="https://patrick-schweizer.github.io/marine-podcasts/feeds/train-as-you-travel.rss" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 17:37:48 +0000</lastBuildDate>
-    <item>
-      <title>A Surveyor's Duty of Care</title>
-      <link>https://www.iims.org.uk/podcasts/a-surveyors-duty-of-care/</link>
-      <guid isPermaLink="true">https://www.iims.org.uk/podcasts/a-surveyors-duty-of-care/</guid>
-      <pubDate>Fri, 08 Aug 2025 07:22:47 +0000</pubDate>
-      <itunes:author>IIMS</itunes:author>
-      <itunes:duration>PT1H25M</itunes:duration>
-      <enclosure url="https://s3.eu-west-2.amazonaws.com/iims-podcasts/A+surveyor's+duty+of+care.m4a" length="34632121" type="audio/mp4"/>
-    </item>
-    <item>
-      <title>Making the best use of a digital camera and digital image asset management</title>
-      <link>https://www.iims.org.uk/podcasts/making-the-best-use-of-a-digital-camera-and-digital-image-asset-management/</link>
-      <guid isPermaLink="true">https://www.iims.org.uk/podcasts/making-the-best-use-of-a-digital-camera-and-digital-image-asset-management/</guid>
-      <pubDate>Fri, 08 Aug 2025 07:22:34 +0000</pubDate>
-      <itunes:author>IIMS</itunes:author>
-      <itunes:duration>PT56M</itunes:duration>
-      <enclosure url="https://s3.eu-west-2.amazonaws.com/iims-podcasts/What+a+surveyor+needs+to+know+about+making+best+use+of+a+digital+camera+and+digital+image+asset+management.m4a" length="22991026" type="audio/mp4"/>
-    </item>
-    <item>
-      <title>How to Write an Expert Report for Court</title>
-      <link>https://www.iims.org.uk/podcasts/how-to-write-an-expert-report-for-court/</link>
-      <guid isPermaLink="true">https://www.iims.org.uk/podcasts/how-to-write-an-expert-report-for-court/</guid>
-      <pubDate>Fri, 08 Aug 2025 07:22:10 +0000</pubDate>
-      <itunes:author>IIMS</itunes:author>
-      <itunes:duration>PT31M</itunes:duration>
-      <enclosure url="https://s3.eu-west-2.amazonaws.com/iims-podcasts/How+to+write+an+expert+report+for+court.m4a" length="12851612" type="audio/mp4"/>
-    </item>
-    <item>
-      <title>The value of our services as a marine surveyor</title>
-      <link>https://www.iims.org.uk/podcasts/the-value-of-our-services-as-a-marine-surveyor/</link>
-      <guid isPermaLink="true">https://www.iims.org.uk/podcasts/the-value-of-our-services-as-a-marine-surveyor/</guid>
-      <pubDate>Fri, 08 Aug 2025 07:22:09 +0000</pubDate>
-      <itunes:author>IIMS</itunes:author>
-      <itunes:duration>PT42M</itunes:duration>
-      <enclosure url="https://iims-new-podcasts.s3.eu-west-2.amazonaws.com/The+value+of+our+services+as+a+marine+surveyor.m4a" length="17200482" type="audio/mp4"/>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 07:26:02 +0000</lastBuildDate>
     <item>
       <title>What the P&amp;I Club expects from the surveyor</title>
       <link>https://www.iims.org.uk/podcasts/what-the-pi-club-expects-from-the-surveyor/</link>
