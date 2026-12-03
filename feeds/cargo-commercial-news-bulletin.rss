@@ -9,7 +9,43 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education"/>
     <atom:link href="https://patrick-schweizer.github.io/marine-podcasts/feeds/cargo-commercial-news-bulletin.rss" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 07:25:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:48:35 +0000</lastBuildDate>
+    <item>
+      <title>December 2026 Cargo &amp; Commercial News Bulletin Podcast</title>
+      <link>https://www.iims.org.uk/podcasts/december-2026-cargo-commercial-news-bulletin-podcast/</link>
+      <guid isPermaLink="true">https://www.iims.org.uk/podcasts/december-2026-cargo-commercial-news-bulletin-podcast/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:author>IIMS</itunes:author>
+      <itunes:duration>PT30M</itunes:duration>
+      <enclosure url="https://iims-media-library.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/12/01115731/December-2026-commercial-shipping-news-bulletin-podcast.mp3" length="29319880" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>November 2026 Cargo &amp; Commercial News Bulletin Podcast</title>
+      <link>https://www.iims.org.uk/podcasts/november-2026-cargo-commercial-news-bulletin-podcast/</link>
+      <guid isPermaLink="true">https://www.iims.org.uk/podcasts/november-2026-cargo-commercial-news-bulletin-podcast/</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:author>IIMS</itunes:author>
+      <itunes:duration>PT28M</itunes:duration>
+      <enclosure url="https://iims-media-library.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/10/30120954/November-2026-commercial-shipping-news-bulletin-podcast.mp3" length="27393088" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>October 2026 Cargo &amp; Commercial News Bulletin Podcast</title>
+      <link>https://www.iims.org.uk/podcasts/october-2026-cargo-commercial-news-bulletin-podcast/</link>
+      <guid isPermaLink="true">https://www.iims.org.uk/podcasts/october-2026-cargo-commercial-news-bulletin-podcast/</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+      <itunes:author>IIMS</itunes:author>
+      <itunes:duration>PT28M</itunes:duration>
+      <enclosure url="https://iims-media-library.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/09/30103009/October-2026-commercial-shipping-news-bulletin-podcast.mp3" length="26997281" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>September 2026 Cargo &amp; Commercial News Bulletin Podcast</title>
+      <link>https://www.iims.org.uk/podcasts/september-2026-cargo-commercial-news-bulletin-podcast/</link>
+      <guid isPermaLink="true">https://www.iims.org.uk/podcasts/september-2026-cargo-commercial-news-bulletin-podcast/</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <itunes:author>IIMS</itunes:author>
+      <itunes:duration>PT33M</itunes:duration>
+      <enclosure url="https://iims-media-library.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/09/01092806/September-2026-commercial-shipping-news-bulletin-podcast.mp3" length="31779570" type="audio/mpeg"/>
+    </item>
     <item>
       <title>August 2026 Cargo &amp; Commercial News Bulletin Podcast</title>
       <link>https://www.iims.org.uk/podcasts/august-2026-cargo-commercial-news-bulletin-podcast/</link>
