@@ -9,7 +9,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education"/>
     <atom:link href="https://patrick-schweizer.github.io/marine-podcasts/feeds/train-as-you-travel.rss" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 05:49:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:31:22 +0000</lastBuildDate>
+    <item>
+      <title>Ethical situations for surveyors</title>
+      <link>https://www.iims.org.uk/podcasts/ethincal-situations-for-surveyors/</link>
+      <guid isPermaLink="true">https://www.iims.org.uk/podcasts/ethincal-situations-for-surveyors/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:23:22 +0000</pubDate>
+      <itunes:author>IIMS</itunes:author>
+      <itunes:duration>PT1M</itunes:duration>
+      <enclosure url="https://iims-new-podcasts.s3.eu-west-2.amazonaws.com/Ethincal+situations+for+surveyors+by+Bill+Weyant+%26+Bob+Kissinger.m4a" length="16767551" type="audio/mp4"/>
+    </item>
     <item>
       <title>A Surveyor's Duty of Care</title>
       <link>https://www.iims.org.uk/podcasts/a-surveyors-duty-of-care/</link>
@@ -54,15 +63,6 @@
       <itunes:author>IIMS</itunes:author>
       <itunes:duration>PT1M</itunes:duration>
       <enclosure url="https://iims-new-podcasts.s3.eu-west-2.amazonaws.com/What+the+P%26I+Club+expects+from+the+surveyor.m4a" length="14144521" type="audio/mp4"/>
-    </item>
-    <item>
-      <title>Ethincal situations for surveyors</title>
-      <link>https://www.iims.org.uk/podcasts/ethincal-situations-for-surveyors/</link>
-      <guid isPermaLink="true">https://www.iims.org.uk/podcasts/ethincal-situations-for-surveyors/</guid>
-      <pubDate>Fri, 08 Aug 2025 07:21:46 +0000</pubDate>
-      <itunes:author>IIMS</itunes:author>
-      <itunes:duration>PT1M</itunes:duration>
-      <enclosure url="https://iims-new-podcasts.s3.eu-west-2.amazonaws.com/Ethincal+situations+for+surveyors+by+Bill+Weyant+%26+Bob+Kissinger.m4a" length="16767551" type="audio/mp4"/>
     </item>
     <item>
       <title>The key components of a good safety management system and how it should be checked</title>
