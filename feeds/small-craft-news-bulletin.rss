@@ -9,7 +9,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education"/>
     <atom:link href="https://patrick-schweizer.github.io/marine-podcasts/feeds/small-craft-news-bulletin.rss" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 13:43:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:07:09 +0000</lastBuildDate>
+    <item>
+      <title>January 2027 Small Craft News Bulletin Podcast</title>
+      <link>https://www.iims.org.uk/podcasts/january-2027-small-craft-news-bulletin-podcast/</link>
+      <guid isPermaLink="true">https://www.iims.org.uk/podcasts/january-2027-small-craft-news-bulletin-podcast/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <itunes:author>IIMS</itunes:author>
+      <itunes:duration>PT26M</itunes:duration>
+      <enclosure url="https://iims-media-library.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/12/22101657/January-2027-small-craft-news-bulletin-podcast.mp3" length="25016155" type="audio/mpeg"/>
+    </item>
     <item>
       <title>December 2026 Small Craft News Bulletin Podcast</title>
       <link>https://www.iims.org.uk/podcasts/december-2026-small-craft-news-bulletin-podcast/</link>
